@@ -1,6 +1,8 @@
 # Laravel Backend Starter
 
-A small Laravel monolith for JSON REST APIs. The Task example shows where to put validation, application rules, and queries so new endpoints can follow the same conventions for input, output, and errors.
+A Laravel starter for building JSON REST APIs with consistent conventions across endpoints. The Task CRUD example shows how to organize request validation, resource responses, pagination, application logic, and error handling.
+
+For a smaller example focused on dependency injection and persistence contracts, see [Laravel Repository Pattern](https://github.com/moazab87/laravel-repository-pattern).
 
 ## Features
 
